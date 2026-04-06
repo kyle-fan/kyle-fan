@@ -2,7 +2,7 @@
 
 I'm a CS student at University of Illinois Urbana-Champaign.
 
-A paper a coauthored: https://arxiv.org/abs/2510.23947
+A paper I helped with: https://arxiv.org/abs/2510.23947
 
 <!--
 **kyle-fan/kyle-fan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
