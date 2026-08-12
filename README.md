@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a CS student at University of Illinois Urbana-Champaign.
+I'm a CS student at Cornell University. I previously spent two years taking CS courses and doing research at the University of Illinois Urbana-Champaign through the University Laboratory Highschool.
 
 A paper I helped with: https://arxiv.org/abs/2510.23947
 
